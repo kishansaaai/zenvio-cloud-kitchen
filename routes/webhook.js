@@ -16,6 +16,7 @@ router.post('/kitchen/order-ready', (req, res) => {
     return res.status(400).json({ error: 'Order is not packed yet' });
   }
 
+  // Prevent double deduction by checking if order has already been processed
   if (processedOrders.has(order_id)) {
     return res.status(200).json({ message: 'Order already processed' });
   }
