@@ -1,0 +1,11 @@
+node_modules/
+package-lock.json
+.git_temp/
+test_script.js
+.env
+.DS_Store
+.idea/
+.vscode/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

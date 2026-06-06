@@ -1,0 +1,12 @@
+{
+  "name": "zenvio-cloud-kitchen",
+  "version": "1.0.0",
+  "description": "Cloud kitchen ledger API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
